@@ -277,7 +277,7 @@ Where the conditional code of an if/while statement spans more than one line, ev
 
 The code inside a repeat..until statement is to be indented 2 spaces
 
-#### `case statements`:
+#### `case` statements:
 
 • Each case condition is to start on a new line, and be indented 2 spaces in relation to the `case` keyword
 
