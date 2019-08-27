@@ -46,11 +46,15 @@ Components shall have a meaningful name, and be suffixed with the component type
 
 ### Type naming
 
-All distinct types shall be named starting with a capital `T`
+All distinct types shall be named starting with a capital `T` except for references imported from a macOS/iOS or Java API
 
 ### Event handler method naming
 
 Event handler methods that are assigned at runtime shall be named logically, pertaining to the event they are handling (with the word “On” removed, if it has one), and be suffixed with the word: `Handler`  e.g. if a handler is assigned in code to the `OnClick` event of a button called `CancelButton`, the handler should be named: `CancelButtonClickHandler`
+
+#### Class constructor and destructor method naming
+
+Class constructors shall be named CreateClass, class destructors shall be named DestroyClass
 
 ### Variable naming
 
@@ -58,6 +62,7 @@ Field variables (i.e. in classes) are to be prefixed with a capital `F`
 
 Local variables are to be prefixed with a capital `L`, with the exception of integer loop variables, which should be named `I` for the first, `J` for the second, and so on.
 
+Boolean properties shall be named with a prefix of a verb indicating the status, e.g. IsDefault, HasChildren, CanFocus
 
 ## Declarations
 
@@ -304,6 +309,8 @@ The code inside a repeat..until statement is to be indented 2 spaces
 Where the intention of a method may be unclear, XML Documentation may be used to clarify the intention. The documentation must immediately precede the method declaration, and must contain at least the summary tag.
 
 ### Comments
+
+Comments should be used sparingly, and should help to clarify **why** the code is doing a certain thing. Comments should avoid stating what is obvious from reading the code.
 
 Comments must appear on their own lines (i.e. not on the same line as code), and must be used for clarifying what the code is intended for. Comments must use the double slash style, i.e. //
 
